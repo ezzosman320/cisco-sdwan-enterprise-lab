@@ -6,7 +6,7 @@ I built a Cisco SD-WAN network in EVE-NG (1 HQ + 3 branches over Internet and MP
 
 > A lab environment, built for learning and for a research paper (under review). It is not a production deployment.
 
-![EVE-NG topology](images/topology-eve-ng.png)
+![EVE-NG topology](images/topology-eve.png)
 
 ## At a glance
 
@@ -208,7 +208,11 @@ The overlay and routing checks on vEdge1.
 ## Related work
 
 - Research paper: *Integrated SD-WAN Framework with Cowrie Honeypot, ELK, and Zabbix for Network Orchestration, Threat Detection, and IoT Monitoring*, submitted to *Scientific Reports* (under review).
-- Another project: an Ansible lab that automates the configuration of a Cisco C8000V.
+- More labs:
+  - [MPLS L3VPN: Multi-Customer Service Provider Network](https://github.com/ezzosman320/mpls-l3vpn-multi-customer-lab)
+  - [VXLAN EVPN: Multi-VNI Layer 2 Fabric](https://github.com/ezzosman320/vxlan-evpn-multi-vni-lab)
+  - [Site-to-Site VPN: GRE over IPsec](https://github.com/ezzosman320/gre-ipsec-site-to-site-vpn-lab)
+  - [Network Automation with Ansible](https://github.com/ezzosman320/ansible-network-automation-lab)
 
 ## Author
 
