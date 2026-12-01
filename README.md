@@ -196,13 +196,20 @@ The overlay and routing checks on vEdge1.
 - **Troubleshooting:** verifying the network with BFD, OMP and per-VPN routing tables
 - **Design thinking:** finding the gaps in a design and closing them
 
+## Documentation
+
+- [Project presentation (PDF)](Docs/SD-WAN-Framework-Presentation.pdf): the full framework, from the SD-WAN design to the honeypot and monitoring layers
+- [Project book (PDF)](Docs/SD-WAN-Project-Book.pdf): the complete written documentation of the project
+
 ## Repository structure
 
 ```
 .
 ├── README.md
 ├── images/    # topology and verification screenshots
-└── Docs/      # presentation and supporting documents
+└── Docs/
+    ├── SD-WAN-Framework-Presentation.pdf
+    └── SD-WAN-Project-Book.pdf
 ```
 
 ## Related work
